@@ -1,0 +1,2 @@
+# Joythish
+Astro numerology
