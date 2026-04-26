@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ஜோதிட எண் சாஸ்திரம்</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600;700&family=Cinzel:wght@400;600;700&family=Noto+Sans+Tamil:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0612;--s:#16102a;--c:#1e1640;--gold:#d4a853;--g2:#f0c96e;--amb:#e8832a;--teal:#1abc9c;--sky:#3498db;--saf:#ff6b2b;--tx:#f0e6d3;--mu:#8a7a9a;--bd:rgba(212,168,83,0.2);}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--tx);font-family:"Noto Sans Tamil",sans-serif;min-height:100vh;}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 20% 20%,rgba(212,168,83,0.05) 0%,transparent 50%),radial-gradient(circle at 80% 80%,rgba(155,89,182,0.07) 0%,transparent 50%);pointer-events:none;z-index:0;}
+.w{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:14px;}
+.hdr{text-align:center;padding:28px 14px 20px;}
+.om{font-size:2rem;color:var(--gold);display:block;margin-bottom:5px;animation:glow 3s ease-in-out infinite alternate;}
+@keyframes glow{from{text-shadow:0 0 8px rgba(212,168,83,0.4);}to{text-shadow:0 0 20px rgba(212,168,83,0.9);}}
+.hdr h1{font-family:"Noto Serif Tamil",serif;font-size:1.7rem;font-weight:700;background:linear-gradient(135deg,var(--gold),var(--g2),var(--amb));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hdr p{color:var(--mu);font-size:0.78rem;margin-top:5px;}
+.hdr::after{content:"";display:block;width:140px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px auto 0;}
+.card{background:linear-gradient(135deg,var(--s),var(--c));border:1px solid var(--bd);border-radius:14px;padding:20px;margin-bottom:16px;}
+.ct{font-family:"Noto Serif Tamil",serif;font-size:0.92rem;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:7px;}
+.ct::before{content:"";width:14px;height:2px;background:var(--gold);}
+.fg{display:flex;flex-direction:column;gap:4px;margin-bottom:11px;}
+.fg label{font-size:0.74rem;color:var(--mu);}
+.fi{background:rgba(255,255,255,0.05);border:1px solid rgba(212,168,83,0.2);border-radius:8px;padding:10px 12px;color:var(--tx);font-family:"Noto Sans Tamil",sans-serif;font-size:0.87rem;outline:none;width:100%;transition:all 0.2s;}
+.fi:focus{border-color:var(--gold);background:rgba(212,168,83,0.07);}
+.fi::placeholder{color:rgba(255,255,255,0.2);}
+select.fi{background:#16102a;color:var(--tx);}
+select.fi option{background:#16102a;color:var(--tx);}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:11px;}
+@media(max-width:500px){.r2{grid-template-columns:1fr;}}
+.clbl{font-size:0.7rem;color:var(--teal);margin-top:4px;min-height:15px;}
+.btn{width:100%;margin-top:4px;padding:13px;background:linear-gradient(135deg,#7b0000,var(--amb),var(--gold));border:none;border-radius:10px;color:#fff;font-family:"Noto Serif Tamil",serif;font-size:1rem;font-weight:600;cursor:pointer;transition:all 0.25s;}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(212,168,83,0.35);}
+.gpsbtn{background:linear-gradient(135deg,#0f7a5a,#1abc9c);border:none;border-radius:8px;padding:10px 12px;color:#fff;cursor:pointer;font-size:0.82rem;font-family:"Noto Sans Tamil",sans-serif;width:100%;}
+.tabs{display:flex;gap:5px;margin-bottom:14px;overflow-x:auto;padding-bottom:3px;}
+.tabs::-webkit-scrollbar{height:3px;}
+.tabs::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px;}
+.tb{padding:6px 13px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:16px;color:var(--mu);font-size:0.74rem;cursor:pointer;white-space:nowrap;transition:all 0.2s;font-family:"Noto Sans Tamil",sans-serif;}
+.tb.on{background:rgba(212,168,83,0.15);border-color:var(--gold);color:var(--gold);}
+.pane{display:none;}.pane.on{display:block;animation:fu 0.35s ease;}
+@keyframes fu{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+.rs{background:linear-gradient(135deg,var(--s),var(--c));border:1px solid var(--bd);border-radius:13px;padding:18px;margin-bottom:15px;position:relative;overflow:hidden;}
+.rs::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;}
+.rs.c1::before{background:linear-gradient(180deg,var(--gold),var(--amb));}
+.rs.c2::before{background:linear-gradient(180deg,var(--teal),var(--sky));}
+.rs.c3::before{background:linear-gradient(180deg,#9b59b6,var(--saf));}
+.rs.c4::before{background:linear-gradient(180deg,var(--saf),var(--gold));}
+.rst{font-family:"Noto Serif Tamil",serif;font-size:0.92rem;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+.ir{display:flex;justify-content:space-between;align-items:flex-start;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.05);gap:8px;}
+.ir:last-child{border-bottom:none;}
+.ik{color:var(--mu);font-size:0.76rem;min-width:115px;}
+.iv{color:var(--tx);font-size:0.8rem;text-align:right;font-family:"Noto Serif Tamil",serif;}
+.hi{color:var(--g2);font-weight:600;}
+.mb{border-radius:13px;padding:17px;margin-bottom:18px;}
+.mb.py{border:2px solid var(--sky);background:rgba(52,152,219,0.06);}
+.mb.ch{border:2px solid var(--gold);background:rgba(212,168,83,0.06);}
+.mhd{display:flex;align-items:center;gap:12px;margin-bottom:13px;flex-wrap:wrap;}
+.mbg{padding:3px 11px;border-radius:5px;font-family:"Cinzel",serif;font-size:0.68rem;font-weight:700;letter-spacing:0.1em;}
+.py .mbg{background:var(--sky);color:#000;}.ch .mbg{background:var(--gold);color:#000;}
+.mnum{font-family:"Cinzel",serif;font-size:2.4rem;font-weight:700;line-height:1;}
+.py .mnum{color:var(--sky);}.ch .mnum{color:var(--g2);}
+.mti{font-family:"Noto Serif Tamil",serif;font-size:0.82rem;color:var(--tx);}
+.mc2{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:9px;}
+.mb2{background:rgba(255,255,255,0.05);border-radius:7px;padding:9px;}
+.mb2 .l{font-size:0.61rem;color:var(--mu);margin-bottom:2px;}
+.mb2 .n{font-family:"Cinzel",serif;font-size:1.35rem;font-weight:700;}
+.py .mb2 .n{color:var(--sky);}.ch .mb2 .n{color:var(--g2);}
+.mb2 .s{font-size:0.68rem;color:var(--tx);margin-top:2px;font-family:"Noto Serif Tamil",serif;}
+.mtr{background:rgba(255,255,255,0.04);border-radius:7px;padding:9px;margin-bottom:9px;font-size:0.78rem;color:var(--tx);font-family:"Noto Serif Tamil",serif;line-height:1.6;}
+.mg4{display:grid;grid-template-columns:1fr 1fr;gap:5px;}
+.mg4 .gi{background:rgba(255,255,255,0.04);border-radius:7px;padding:7px 8px;}
+.mg4 .gi .l{font-size:0.6rem;color:var(--mu);}
+.mg4 .gi .v{font-size:0.76rem;color:var(--tx);font-family:"Noto Serif Tamil",serif;margin-top:2px;}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:7px;margin-top:7px;}
+/* South Indian Chart */
+.si-chart{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--gold);border-radius:4px;background:var(--s);margin-bottom:16px;aspect-ratio:1;}
+.si-cell{border:1px solid rgba(212,168,83,0.3);padding:4px 3px;font-size:0.62rem;color:var(--tx);font-family:"Noto Serif Tamil",serif;min-height:60px;display:flex;flex-direction:column;gap:1px;overflow:hidden;}
+.si-cell.empty{background:rgba(212,168,83,0.04);}
+.si-cell.center{display:flex;align-items:center;justify-content:center;font-family:"Noto Serif Tamil",serif;font-size:0.75rem;color:var(--gold);font-weight:600;text-align:center;background:rgba(212,168,83,0.06);}
+.si-cell .rnum{font-size:0.55rem;color:var(--mu);margin-bottom:1px;}
+.si-cell .graha{font-size:0.65rem;color:var(--g2);line-height:1.3;}
+.si-cell .lagna-mark{font-size:0.58rem;color:var(--saf);font-weight:700;}
+.chart-title{font-family:"Noto Serif Tamil",serif;font-size:0.82rem;color:var(--gold);text-align:center;margin-bottom:6px;}
+.charts-wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;}
+@media(max-width:480px){.charts-wrap{grid-template-columns:1fr;}}
+.gc{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px 6px;text-align:center;}
+.gc .gn{font-size:0.66rem;color:var(--mu);}
+.gc .gr{font-size:0.78rem;color:var(--tx);font-family:"Noto Serif Tamil",serif;margin-top:2px;}
+.gc .gd{font-size:0.63rem;color:var(--gold);font-family:"Cinzel",serif;margin-top:2px;}
+.dc{border:1px solid var(--gold);border-radius:7px;padding:8px 11px;background:rgba(212,168,83,0.08);font-size:0.8rem;color:var(--g2);font-family:"Noto Serif Tamil",serif;margin-bottom:13px;}
+.dr{margin-bottom:9px;}
+.dh{display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px;}
+.dp{font-family:"Noto Serif Tamil",serif;}
+.dt{color:var(--mu);font-size:0.7rem;}
+.db{background:rgba(255,255,255,0.06);border-radius:3px;height:5px;overflow:hidden;}
+.df{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--amb));}
+.tr{display:flex;flex-wrap:wrap;gap:5px;margin-top:3px;}
+.tg{padding:4px 10px;border-radius:14px;font-size:0.74rem;font-family:"Noto Serif Tamil",serif;}
+.tn{background:rgba(52,152,219,0.2);color:var(--sky);border:1px solid rgba(52,152,219,0.3);}
+.td{background:rgba(212,168,83,0.2);color:var(--g2);border:1px solid rgba(212,168,83,0.3);}
+.tc{background:rgba(26,188,156,0.15);color:var(--teal);border:1px solid rgba(26,188,156,0.3);}
+.te{background:rgba(155,89,182,0.2);color:#c39bd3;border:1px solid rgba(155,89,182,0.3);}
+.tg2{background:rgba(255,107,43,0.15);color:#ffaa80;border:1px solid rgba(255,107,43,0.3);}
+.rb{background:linear-gradient(135deg,rgba(212,168,83,0.08),rgba(155,89,182,0.05));border:1px solid rgba(212,168,83,0.22);border-radius:11px;padding:17px;font-family:"Noto Serif Tamil",serif;line-height:1.85;font-size:0.83rem;}
+.rb strong{color:var(--g2);}
+.foot{text-align:center;padding:20px 10px;color:var(--mu);font-size:0.68rem;border-top:1px solid rgba(255,255,255,0.05);margin-top:6px;}
+.foot span{color:var(--gold);}
+#results{display:none;}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="hdr">
+  <span class="om">ॐ</span>
+  <h1>ஜோதிட எண் சாஸ்திரம்</h1>
+  <p>Numerology · Vedic Astrology · Tirukanitham</p>
+</div>
+
+<div class="card">
+  <div class="ct">தகவல்களை உள்ளிடவும்</div>
+
+  <div class="fg">
+    <label>முழு பெயர் (Tamil or English)</label>
+    <input class="fi" type="text" id="nm" placeholder="உ.ம்: RK Santharaj">
+  </div>
+
+  <div class="r2">
+    <div class="fg">
+      <label>பிறந்த தேதி</label>
+      <input class="fi" type="date" id="bd">
+    </div>
+    <div class="fg">
+      <label>பிறந்த நேரம்</label>
+      <input class="fi" type="time" id="bt" value="06:00">
+    </div>
+  </div>
+
+  <div class="fg">
+    <label>பிறந்த இடம்</label>
+    <select class="fi" id="cs" onchange="onPlace()">
+      <option value="">— நகரம் தேர்வு செய்யவும் —</option>
+      <optgroup label="🔶 தமிழ்நாடு">
+        <option value="13.0827|80.2707|5.5">சென்னை · Chennai</option>
+        <option value="12.9165|79.1325|5.5">வேலூர் · Vellore</option>
+        <option value="12.8333|79.7000|5.5">காஞ்சீபுரம் · Kancheepuram</option>
+        <option value="11.9416|79.8083|5.5">புதுச்சேரி · Pondicherry</option>
+        <option value="11.6643|78.1460|5.5">சேலம் · Salem</option>
+        <option value="11.3410|77.7172|5.5">ஈரோடு · Erode</option>
+        <option value="11.2189|78.1674|5.5">நாமக்கல் · Namakkal</option>
+        <option value="11.1085|77.3411|5.5">திருப்பூர் · Tiruppur</option>
+        <option value="11.0168|76.9558|5.5">கோயம்புத்தூர் · Coimbatore</option>
+        <option value="10.6595|77.0077|5.5">பொள்ளாச்சி · Pollachi</option>
+        <option value="10.4539|77.4621|5.5">பழனி · Palani</option>
+        <option value="10.3673|77.9803|5.5">டிண்டுக்கல் · Dindigul</option>
+        <option value="10.7905|78.7047|5.5">திருச்சி · Trichy</option>
+        <option value="10.7870|79.1378|5.5">தஞ்சாவூர் · Thanjavur</option>
+        <option value="10.9617|79.3788|5.5">கும்பகோணம் · Kumbakonam</option>
+        <option value="10.9601|78.0766|5.5">கரூர் · Karur</option>
+        <option value="9.9252|78.1198|5.5">மதுரை · Madurai</option>
+        <option value="9.4533|77.7969|5.5">சிவகாசி · Sivakasi</option>
+        <option value="9.3639|78.8395|5.5">இராமநாதபுரம் · Ramanathapuram</option>
+        <option value="9.2800|79.1300|5.5">ராமேஸ்வரம் · Rameswaram</option>
+        <option value="8.7139|77.7567|5.5">திருநெல்வேலி · Tirunelveli</option>
+        <option value="8.7642|77.7567|5.5">தூத்துக்குடி · Thoothukudi</option>
+        <option value="8.5012|77.6500|5.5">கன்னியாகுமரி · Kanyakumari</option>
+        <option value="8.1833|77.4119|5.5">நாகர்கோவில் · Nagercoil</option>
+        <option value="12.7409|77.8253|5.5">ஓசூர் · Hosur</option>
+        <option value="13.3379|80.0958|5.5">திருவள்ளூர் · Tiruvallur</option>
+        <option value="12.2253|79.0747|5.5">திருவண்ணாமலை · Tiruvannamalai</option>
+        <option value="11.7480|79.7714|5.5">கடலூர் · Cuddalore</option>
+        <option value="10.7672|79.8449|5.5">நாகப்பட்டினம் · Nagapattinam</option>
+        <option value="10.9073|79.8530|5.5">மயிலாடுதுறை · Mayiladuthurai</option>
+        <option value="11.4333|79.9667|5.5">சிதம்பரம் · Chidambaram</option>
+        <option value="12.1211|79.9148|5.5">விழுப்புரம் · Villupuram</option>
+        <option value="12.5186|78.2138|5.5">கிருஷ்ணகிரி · Krishnagiri</option>
+      </optgroup>
+      <optgroup label="🇮🇳 கேரளா">
+        <option value="8.5241|76.9366|5.5">திருவனந்தபுரம் · Trivandrum</option>
+        <option value="9.9312|76.2673|5.5">கொச்சி · Kochi</option>
+        <option value="11.2588|75.7804|5.5">கோழிக்கோடு · Kozhikode</option>
+        <option value="10.5276|76.2144|5.5">திருச்சூர் · Thrissur</option>
+        <option value="10.8505|76.2711|5.5">பாலக்காடு · Palakkad</option>
+        <option value="8.8932|76.6141|5.5">கொல்லம் · Kollam</option>
+        <option value="11.8745|75.3704|5.5">கண்ணூர் · Kannur</option>
+      </optgroup>
+      <optgroup label="🇮🇳 கர்நாடகா">
+        <option value="12.9716|77.5946|5.5">பெங்களூரு · Bengaluru</option>
+        <option value="12.2958|76.6394|5.5">மைசூரு · Mysuru</option>
+        <option value="15.3647|75.1240|5.5">ஹுப்ளி · Hubli</option>
+        <option value="12.9141|74.8560|5.5">மங்களூரு · Mangaluru</option>
+      </optgroup>
+      <optgroup label="🇮🇳 ஆந்திரா / தெலுங்கானா">
+        <option value="17.3850|78.4867|5.5">ஹைதராபாத் · Hyderabad</option>
+        <option value="17.6868|83.2185|5.5">விசாகப்பட்டினம் · Vizag</option>
+        <option value="16.5062|80.6480|5.5">விஜயவாடா · Vijayawada</option>
+        <option value="13.6288|79.4192|5.5">திருப்பதி · Tirupati</option>
+      </optgroup>
+      <optgroup label="🇮🇳 மகாராஷ்டிரா / குஜராத்">
+        <option value="19.0760|72.8777|5.5">மும்பை · Mumbai</option>
+        <option value="18.5204|73.8567|5.5">புணே · Pune</option>
+        <option value="21.1458|79.0882|5.5">நாக்பூர் · Nagpur</option>
+        <option value="23.0225|72.5714|5.5">அகமதாபாத் · Ahmedabad</option>
+        <option value="21.1702|72.8311|5.5">சூரத் · Surat</option>
+      </optgroup>
+      <optgroup label="🇮🇳 வட / கிழக்கு இந்தியா">
+        <option value="28.6139|77.2090|5.5">டெல்லி · Delhi</option>
+        <option value="26.9124|75.7873|5.5">ஜெய்ப்பூர் · Jaipur</option>
+        <option value="26.8467|80.9462|5.5">லக்னோ · Lucknow</option>
+        <option value="25.3176|82.9739|5.5">வாரணாசி · Varanasi</option>
+        <option value="22.5726|88.3639|5.5">கொல்கத்தா · Kolkata</option>
+        <option value="26.1445|91.7362|5.5">குவாஹாட்டி · Guwahati</option>
+      </optgroup>
+      <optgroup label="🌏 இலங்கை">
+        <option value="6.9271|79.8612|5.5">கொழும்பு · Colombo</option>
+        <option value="7.2906|80.6337|5.5">கண்டி · Kandy</option>
+        <option value="9.6615|80.0255|5.5">யாழ்ப்பாணம் · Jaffna</option>
+      </optgroup>
+      <optgroup label="🌏 தென்கிழக்கு ஆசியா">
+        <option value="1.3521|103.8198|8">சிங்கப்பூர் · Singapore</option>
+        <option value="3.1390|101.6869|8">குவாலாலம்பூர் · KL</option>
+        <option value="5.4141|100.3288|8">பினாங் · Penang</option>
+        <option value="13.7563|100.5018|7">பாங்காக் · Bangkok</option>
+        <option value="14.5995|120.9842|8">மணிலா · Manila</option>
+        <option value="23.8103|90.4125|6">டாக்கா · Dhaka</option>
+        <option value="27.7172|85.3240|5.75">காட்மாண்டு · Kathmandu</option>
+      </optgroup>
+      <optgroup label="🌍 மத்திய கிழக்கு">
+        <option value="25.2048|55.2708|4">துபாய் · Dubai</option>
+        <option value="24.4539|54.3773|4">அபுதாபி · Abu Dhabi</option>
+        <option value="25.3462|55.4211|4">ஷார்ஜா · Sharjah</option>
+        <option value="23.5880|58.3829|4">மஸ்கட் · Muscat</option>
+        <option value="24.7136|46.6753|3">ரியாத் · Riyadh</option>
+        <option value="21.4858|39.1925|3">ஜெட்டா · Jeddah</option>
+        <option value="25.2854|51.5310|3">தோஹா · Doha</option>
+        <option value="29.3759|47.9774|3">குவைத் · Kuwait City</option>
+        <option value="26.0667|50.5577|3">பஹ்ரைன் · Bahrain</option>
+      </optgroup>
+      <optgroup label="🌍 ஆப்பிரிக்கா">
+        <option value="30.0444|31.2357|2">கெய்ரோ · Cairo</option>
+        <option value="-1.2921|36.8219|3">நைரோபி · Nairobi</option>
+        <option value="-26.2041|28.0473|2">ஜோகன்னஸ்பர்க் · Johannesburg</option>
+      </optgroup>
+      <optgroup label="🌍 ஐரோப்பா">
+        <option value="51.5074|-0.1278|0">லண்டன் · London</option>
+        <option value="48.8566|2.3522|1">பாரிஸ் · Paris</option>
+        <option value="52.5200|13.4050|1">பெர்லின் · Berlin</option>
+        <option value="50.1109|8.6821|1">ஃப்ராங்க்ஃபர்ட் · Frankfurt</option>
+        <option value="52.3676|4.9041|1">ஆம்ஸ்டர்டாம் · Amsterdam</option>
+        <option value="47.3769|8.5417|1">சூரிக் · Zurich</option>
+        <option value="41.9028|12.4964|1">ரோம் · Rome</option>
+        <option value="40.4168|-3.7038|1">மாட்ரிட் · Madrid</option>
+        <option value="55.7558|37.6173|3">மாஸ்கோ · Moscow</option>
+        <option value="41.0082|28.9784|3">இஸ்தான்புல் · Istanbul</option>
+      </optgroup>
+      <optgroup label="🌎 அமெரிக்கா / கனடா">
+        <option value="40.7128|-74.0060|-5">நியூயார்க் · New York</option>
+        <option value="34.0522|-118.2437|-8">லாஸ் ஏஞ்சல்ஸ் · LA</option>
+        <option value="41.8781|-87.6298|-6">சிக்காகோ · Chicago</option>
+        <option value="29.7604|-95.3698|-6">ஹூஸ்டன் · Houston</option>
+        <option value="37.7749|-122.4194|-8">சான் ஃபிரான்சிஸ்கோ · SF</option>
+        <option value="38.9072|-77.0369|-5">வாஷிங்டன் · DC</option>
+        <option value="33.7490|-84.3880|-5">அட்லாண்டா · Atlanta</option>
+        <option value="25.7617|-80.1918|-5">மியாமி · Miami</option>
+        <option value="43.6532|-79.3832|-5">டொராண்டோ · Toronto</option>
+        <option value="49.2827|-123.1207|-8">வான்கூவர் · Vancouver</option>
+        <option value="45.5017|-73.5673|-5">மாண்ட்ரியல் · Montreal</option>
+      </optgroup>
+      <optgroup label="🌏 ஆஸ்திரேலியா / ஆசியா">
+        <option value="-33.8688|151.2093|10">சிட்னி · Sydney</option>
+        <option value="-37.8136|144.9631|10">மெல்பர்ன் · Melbourne</option>
+        <option value="-27.4698|153.0251|10">பிரிஸ்பேன் · Brisbane</option>
+        <option value="-36.8485|174.7633|12">ஆக்லாண்ட் · Auckland</option>
+        <option value="35.6762|139.6503|9">டோக்கியோ · Tokyo</option>
+        <option value="37.5665|126.9780|9">சியோல் · Seoul</option>
+        <option value="39.9042|116.4074|8">பெய்ஜிங் · Beijing</option>
+        <option value="31.2304|121.4737|8">ஷாங்காய் · Shanghai</option>
+        <option value="22.3193|114.1694|8">ஹாங்காங் · Hong Kong</option>
+      </optgroup>
+    </select>
+    <div class="clbl" id="clbl"></div>
+  </div>
+
+  <div class="r2">
+    <div class="fg">
+      <label>பாலினம்</label>
+      <select class="fi" id="gn">
+        <option value="m">ஆண்</option>
+        <option value="f">பெண்</option>
+      </select>
+    </div>
+    <div class="fg">
+      <label>&nbsp;</label>
+      <button class="gpsbtn" onclick="useGPS()">📍 GPS இடம்</button>
+    </div>
+  </div>
+
+  <button class="btn" onclick="go()">✦ கணிக்கவும் ✦</button>
+</div>
+
+<div id="results">
+  <div class="tabs">
+    <button class="tb on" onclick="showTab('pn',this)">🔢 எண்கணிதம்</button>
+    <button class="tb"   onclick="showTab('pp',this)">📅 பஞ்சாங்கம்</button>
+    <button class="tb"   onclick="showTab('pa',this)">🌙 ஜோதிடம்</button>
+    <button class="tb"   onclick="showTab('pd',this)">⏳ தசா</button>
+    <button class="tb"   onclick="showTab('pl',this)">✨ அதிர்ஷ்டம்</button>
+    <button class="tb"   onclick="showTab('pr',this)">📜 அறிக்கை</button>
+  </div>
+  <div id="pn" class="pane on"></div>
+  <div id="pp" class="pane"></div>
+  <div id="pa" class="pane"></div>
+  <div id="pd" class="pane"></div>
+  <div id="pl" class="pane"></div>
+  <div id="pr" class="pane"></div>
+</div>
+
+<div class="foot"><span>ஜோதிட எண் சாஸ்திரம்</span> · Tirukanitham · For spiritual guidance only</div>
+</div>
+
+<script>
+// ── LOCATION ──
+var LOC = null;
+
+function onPlace() {
+  var sel = document.getElementById('cs');
+  var val = sel.value;
+  var lbl = document.getElementById('clbl');
+  if (!val) { LOC = null; lbl.textContent = ''; return; }
+  var parts = val.split('|');
+  var lat = parseFloat(parts[0]);
+  var lon = parseFloat(parts[1]);
+  var tz  = parseFloat(parts[2]);
+  var name = sel.options[sel.selectedIndex].text;
+  LOC = { lat: lat, lon: lon, tz: tz, name: name };
+  lbl.textContent = '✅ ' + lat.toFixed(4) + '°N  ' + lon.toFixed(4) + '°E  UTC' + (tz >= 0 ? '+' : '') + tz;
+  lbl.style.color = '#1abc9c';
+}
+
+function useGPS() {
+  var lbl = document.getElementById('clbl');
+  if (!navigator.geolocation) { lbl.textContent = '❌ GPS இல்லை'; return; }
+  lbl.textContent = '📡 கண்டறிகிறது...';
+  lbl.style.color = '#d4a853';
+  navigator.geolocation.getCurrentPosition(
+    function(p) {
+      LOC = { lat: p.coords.latitude, lon: p.coords.longitude,
+              tz: -new Date().getTimezoneOffset() / 60, name: 'GPS இடம்' };
+      lbl.textContent = '✅ GPS: ' + LOC.lat.toFixed(4) + '°N  ' + LOC.lon.toFixed(4) + '°E';
+      lbl.style.color = '#1abc9c';
+    },
+    function() { lbl.textContent = '❌ GPS கிடைக்கவில்லை — நகரம் தேர்வு செய்யவும்'; lbl.style.color = '#e74c3c'; },
+    { timeout: 10000, enableHighAccuracy: true }
+  );
+}
+
+function getLoc() {
+  if (LOC) return LOC;
+  return { lat: 13.0827, lon: 80.2707, tz: 5.5, name: 'சென்னை (default)' };
+}
+
+// ── TABS ──
+function showTab(id, btn) {
+  var panes = document.querySelectorAll('.pane');
+  var tabs  = document.querySelectorAll('.tb');
+  for (var i = 0; i < panes.length; i++) panes[i].classList.remove('on');
+  for (var i = 0; i < tabs.length;  i++) tabs[i].classList.remove('on');
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+
+function ir(k, v, hi) {
+  return '<div class="ir"><span class="ik">' + k + '</span><span class="iv' + (hi ? ' hi' : '') + '">' + v + '</span></div>';
+}
+
+// ── NUMEROLOGY ──
+var PYTH = {A:1,B:2,C:3,D:4,E:5,F:6,G:7,H:8,I:9,J:1,K:2,L:3,M:4,N:5,O:6,P:7,Q:8,R:9,S:1,T:2,U:3,V:4,W:5,X:6,Y:7,Z:8};
+var CHALD= {A:1,B:2,C:3,D:4,E:5,F:8,G:3,H:5,I:1,J:1,K:2,L:3,M:4,N:5,O:7,P:8,Q:1,R:2,S:3,T:4,U:6,V:6,W:6,X:5,Y:1,Z:7};
+var NM = {
+  1:{t:'சூரிய எண் (Sun)',tr:'தலைமை, சுதந்திரம், புதுமை, ஆற்றல்',pl:'சூரியன்',ra:'சிம்மம்',go:'சூரிய பகவான்',ge:'மாணிக்கம்',co:'சிவப்பு/தங்கம்',da:['ஞாயிறு','திங்கள்']},
+  2:{t:'சந்திர எண் (Moon)',tr:'உணர்வு, கற்பனை, அன்பு, சகிப்பு',pl:'சந்திரன்',ra:'கடகம்',go:'பார்வதி',ge:'முத்து',co:'வெள்ளை/மஞ்சள்',da:['திங்கள்','வெள்ளி']},
+  3:{t:'குரு எண் (Jupiter)',tr:'ஞானம், வளம், சமூகம், ஆன்மீகம்',pl:'குரு',ra:'தனுசு/மீனம்',go:'தட்சிணாமூர்த்தி',ge:'புஷ்பராகம்',co:'மஞ்சள்/தங்கம்',da:['வியாழன்','செவ்வாய்']},
+  4:{t:'ராகு எண் (Rahu)',tr:'உழைப்பு, நடைமுறை, ஒழுக்கம்',pl:'ராகு',ra:'கும்பம்',go:'துர்கை',ge:'கோமேதகம்',co:'நீலம்/சாம்பல்',da:['சனி','ஞாயிறு']},
+  5:{t:'புதன் எண் (Mercury)',tr:'புத்திசாலி, தகவல்தொடர்பு, வியாபாரம்',pl:'புதன்',ra:'மிதுனம்/கன்னி',go:'விஷ்ணு',ge:'மரகதம்',co:'பச்சை/நீலம்',da:['புதன்','வெள்ளி']},
+  6:{t:'சுக்கிர எண் (Venus)',tr:'அழகு, கலை, அன்பு, வசதி',pl:'சுக்கிரன்',ra:'ரிஷபம்/துலாம்',go:'லட்சுமி',ge:'வைரம்',co:'வெள்ளை/இளஞ்சிவப்பு',da:['வெள்ளி','புதன்']},
+  7:{t:'கேது எண் (Ketu)',tr:'ஆன்மீகம், தத்துவம், ரகசியம்',pl:'கேது',ra:'மீனம்',go:'கணேஷ்',ge:'வைடூரியம்',co:'வயலட்/கடல்நீலம்',da:['புதன்','திங்கள்']},
+  8:{t:'சனி எண் (Saturn)',tr:'கடினம், பொறுமை, நீதி, சோதனை',pl:'சனி',ra:'மகரம்/கும்பம்',go:'சனீஸ்வரர்',ge:'நீலம்',co:'கருப்பு/நீலநிறம்',da:['சனி','வியாழன்']},
+  9:{t:'செவ்வாய் எண் (Mars)',tr:'தைரியம், போர்க்குணம், நேர்மை',pl:'செவ்வாய்',ra:'மேஷம்/விருச்சிகம்',go:'முருகன்',ge:'பவளம்',co:'சிவப்பு/மஞ்சள்',da:['செவ்வாய்','வியாழன்']}
+};
+function red(n){while(n>9&&n!==11&&n!==22&&n!==33)n=String(n).split('').reduce(function(a,b){return a+parseInt(b);},0);return n;}
+function cname(name,map){var c=name.toUpperCase().replace(/[^A-Z]/g,'');return red(c.split('').reduce(function(a,ch){return a+(map[ch]||0);},0))||1;}
+function clp(dob){return red(dob.replace(/-/g,'').split('').map(Number).reduce(function(a,b){return a+b;},0));}
+function csoul(name){var V='AEIOU',c=name.toUpperCase().replace(/[^A-Z]/g,'');return red(c.split('').filter(function(ch){return V.indexOf(ch)>=0;}).reduce(function(a,ch){return a+(PYTH[ch]||0);},0))||1;}
+
+// ── ASTRONOMY ──
+var D2R=Math.PI/180, R2D=180/Math.PI;
+function jd(y,m,d,h){if(m<=2){y--;m+=12;}var A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+h/24+B-1524.5;}
+function bjd(y,m,d,hl,tz){var h=hl-tz,dd=d;if(h<0){h+=24;dd--;}if(h>=24){h-=24;dd++;}return jd(y,m,dd,h);}
+function ayn(J){return 23.4731+0.013646*(J-2451545)/36525;}
+function sid(t,J){return((t-ayn(J))%360+360)%360;}
+function sunL(J){var T=(J-2451545)/36525;var L=(280.46646+36000.76983*T)%360,M=((357.52911+35999.05029*T)%360)*D2R;var C=(1.914602-0.004817*T)*Math.sin(M)+0.019993*Math.sin(2*M);return((L+C)%360+360)%360;}
+function moonL(J){
+  var T=(J-2451545)/36525;
+  var Lp=((218.3164477+481267.88123421*T)%360+360)%360;
+  var D=((297.8501921+445267.1114034*T)%360+360)%360;
+  var M=((357.5291092+35999.0502909*T)%360+360)%360;
+  var Mp=((93.2720950+477198.8675055*T)%360+360)%360;
+  var F=((93.2720993+483202.0175233*T)%360+360)%360;
+  var r=D2R;
+  var lon=Lp+6.288774*Math.sin(Mp*r)+1.274027*Math.sin((2*D-Mp)*r)+0.658314*Math.sin(2*D*r)+0.213618*Math.sin(2*Mp*r)-0.185116*Math.sin(M*r)-0.114332*Math.sin(2*F*r)+0.058793*Math.sin((2*D-2*Mp)*r)+0.057066*Math.sin((2*D-M-Mp)*r)+0.053322*Math.sin((2*D+Mp)*r)+0.045758*Math.sin((2*D-M)*r)-0.040923*Math.sin((M-Mp)*r)-0.034720*Math.sin(D*r);
+  return((lon%360)+360)%360;
+}
+function gmst(J){var T=(J-2451545)/36525;return((280.46061837+360.98564736629*(J-2451545)+0.000387933*T*T-T*T*T/38710000)%360+360)%360;}
+function calcLagna(y,m,d,hl,lat,lon,tz){
+  var J=bjd(y,m,d,hl,tz);
+  var T=(J-2451545)/36525;
+  var lst=((gmst(J)+lon)%360+360)%360;
+  var eps=(23.439291111-0.013004167*T)*D2R;
+  var lstr=lst*D2R,latr=lat*D2R;
+  var asc=Math.atan2(-Math.cos(lstr),Math.sin(eps)*Math.tan(latr)+Math.cos(eps)*Math.sin(lstr))*R2D;
+  asc=(asc+360)%360;
+  if(Math.cos(lstr)>0) asc=(asc+180)%360;
+  return Math.floor(sid(asc,J)/30)%12;
+}
+function sunrise(y,m,d,lat,lon,tz){
+  var J=jd(y,m,d,12-tz);
+  var T=(J-2451545)/36525;
+  var L=(280.46646+36000.76983*T)%360,M=((357.52911+35999.05029*T)%360)*D2R;
+  var C=(1.914602-0.004817*T)*Math.sin(M)+0.019993*Math.sin(2*M);
+  var sl=(L+C)*D2R,eps=(23.439291111-0.013004167*T)*D2R;
+  var sinDec=Math.sin(eps)*Math.sin(sl),dec=Math.asin(sinDec);
+  var cosH=(Math.cos(90.8333*D2R)-Math.sin(lat*D2R)*sinDec)/(Math.cos(lat*D2R)*Math.cos(dec));
+  if(cosH<-1||cosH>1)return{rise:'—',set:'—',noon:'12:00'};
+  var H=Math.acos(cosH)*R2D;
+  var y2=Math.tan(eps/2)*Math.tan(eps/2);
+  var eot=4*R2D*(y2*Math.sin(2*L*D2R)-2*0.016708634*Math.sin(M));
+  var noon=12-lon/15+tz-eot/60;
+  var r=noon-H/15,s=noon+H/15;
+  function fmt(h){h=((h%24)+24)%24;var hr=Math.floor(h),mn=Math.round((h-hr)*60);if(mn===60){hr++;mn=0;}return String(hr).padStart(2,'0')+':'+String(mn).padStart(2,'0');}
+  return{rise:fmt(r),set:fmt(s),noon:fmt(noon)};
+}
+function graha(J){
+  var T=(J-2451545)/36525;
+  var sS=sid(sunL(J),J),mS=sid(moonL(J),J);
+  function pl(L0,Ld){return sid(((L0+Ld*T)%360+360)%360,J);}
+  var lons=[sS,mS,pl(355.433,19140.2993),pl(252.2509,149472.6674),pl(34.3515,3034.9057),pl(181.9798,58517.8156),pl(50.0774,1222.1138)];
+  var rahu=((125.0445-1934.1363*T)%360+360)%360,rS=sid(rahu,J);
+  lons.push(rS,(rS+180)%360);
+  var R=['மேஷம்','ரிஷபம்','மிதுனம்','கடகம்','சிம்மம்','கன்னி','துலாம்','விருச்சிகம்','தனுசு','மகரம்','கும்பம்','மீனம்'];
+  var names=['சூரியன்','சந்திரன்','செவ்வாய்','புதன்','குரு','சுக்கிரன்','சனி','ராகு','கேது'];
+  return names.map(function(n,i){return{n:n,r:R[Math.floor(lons[i]/30)%12],d:(lons[i]%30).toFixed(1),lon:lons[i]};});
+}
+var RASI=['மேஷம்','ரிஷபம்','மிதுனம்','கடகம்','சிம்மம்','கன்னி','துலாம்','விருச்சிகம்','தனுசு','மகரம்','கும்பம்','மீனம்'];
+var NK=[
+  {n:'அஸ்வினி',l:'கேது',d:'அஸ்வினி குமாரர்கள்'},{n:'பரணி',l:'சுக்கிரன்',d:'யமன்'},
+  {n:'கார்த்திகை',l:'சூரியன்',d:'அக்னி'},{n:'ரோஹிணி',l:'சந்திரன்',d:'பிரம்மா'},
+  {n:'மிருகசீரிடம்',l:'செவ்வாய்',d:'சோமன்'},{n:'திருவாதிரை',l:'ராகு',d:'ருத்திரன்'},
+  {n:'புனர்பூசம்',l:'குரு',d:'அதிதி'},{n:'பூசம்',l:'சனி',d:'பிரகஸ்பதி'},
+  {n:'ஆயில்யம்',l:'புதன்',d:'சர்ப்பம்'},{n:'மகம்',l:'கேது',d:'பிதுர்கள்'},
+  {n:'பூரம்',l:'சுக்கிரன்',d:'பகன்'},{n:'உத்திரம்',l:'சூரியன்',d:'ஆர்யமன்'},
+  {n:'அஸ்தம்',l:'சந்திரன்',d:'சவிதா'},{n:'சித்திரை',l:'செவ்வாய்',d:'விஸ்வகர்மா'},
+  {n:'சுவாதி',l:'ராகு',d:'வாயு'},{n:'விசாகம்',l:'குரு',d:'இந்திரன்'},
+  {n:'அனுஷம்',l:'சனி',d:'மித்ரன்'},{n:'கேட்டை',l:'புதன்',d:'இந்திரன்'},
+  {n:'மூலம்',l:'கேது',d:'நிர்ருதி'},{n:'பூராடம்',l:'சுக்கிரன்',d:'ஆப்'},
+  {n:'உத்தராடம்',l:'சூரியன்',d:'விஸ்வேதேவர்'},{n:'திருவோணம்',l:'சந்திரன்',d:'விஷ்ணு'},
+  {n:'அவிட்டம்',l:'செவ்வாய்',d:'வசு'},{n:'சதயம்',l:'ராகு',d:'வருணன்'},
+  {n:'பூரட்டாதி',l:'குரு',d:'அஜேகபாதன்'},{n:'உத்தரட்டாதி',l:'சனி',d:'அஹிர்புத்னியன்'},
+  {n:'ரேவதி',l:'புதன்',d:'பூஷன்'}
+];
+var DASHA=[{n:'கேது',y:7},{n:'சுக்கிரன்',y:20},{n:'சூரியன்',y:6},{n:'சந்திரன்',y:10},{n:'செவ்வாய்',y:7},{n:'ராகு',y:18},{n:'குரு',y:16},{n:'சனி',y:19},{n:'புதன்',y:17}];
+var TN=['பிரதமை','துவிதியை','திருதியை','சதுர்த்தி','பஞ்சமி','சஷ்டி','சப்தமி','அஷ்டமி','நவமி','தசமி','ஏகாதசி','துவாதசி','திரயோதசி','சதுர்தசி','பௌர்ணமி','பிரதமை','துவிதியை','திருதியை','சதுர்த்தி','பஞ்சமி','சஷ்டி','சப்தமி','அஷ்டமி','நவமி','தசமி','ஏகாதசி','துவாதசி','திரயோதசி','சதுர்தசி','அமாவாசை'];
+var YN=['விஷ்கம்ப','பிரீதி','ஆயுஷ்மான்','சௌபாக்கிய','சோபன','அதிகண்ட','சுகர்மன்','திருதி','சூல','கண்ட','விருத்தி','த்ருவ','வியாக்கத','அர்சன','பிரஜாபதி','சித்த','சாத்திய','சுபர','சுக்ல','ப்ரம்மன்','இந்திர','வைதிருதி','விஷ்கம்ப','பரிக','சிவ','சித்த','சாத்திய'];
+var KN=['பவ','பாலவ','கௌலவ','தைதுல','கரஜ','வணிஜ','விஷ்டி','சகுனி','சதுஷ்பாத','நாக','கிம்ஸ்துக்ன'];
+var VN=['ஞாயிற்றுக்கிழமை','திங்கட்கிழமை','செவ்வாய்க்கிழமை','புதன்கிழமை','வியாழக்கிழமை','வெள்ளிக்கிழமை','சனிக்கிழமை'];
+var VL=['சூரியன்','சந்திரன்','செவ்வாய்','புதன்','குரு','சுக்கிரன்','சனி'];
+
+function nkpada(J){var ms=sid(moonL(J),J),sz=360/27,i=Math.floor(ms/sz),p=Math.floor((ms%sz)/(sz/4))+1;return{i:i,p:p};}
+function tithi(J){var s=sid(sunL(J),J),m=sid(moonL(J),J),d=m-s;if(d<0)d+=360;return Math.floor(d/12)+1;}
+function yoga(J){var s=sid(sunL(J),J),m=sid(moonL(J),J),sm=s+m;if(sm>=360)sm-=360;return Math.floor(sm/(360/27));}
+function karan(J){var s=sid(sunL(J),J),m=sid(moonL(J),J),d=m-s;if(d<0)d+=360;return Math.floor(d/6)%11;}
+function vaara(J){return Math.floor(J+1.5)%7;}
+
+// Navamsa (D9) calculation
+function navamsaSign(lon) {
+  var rasi = Math.floor(lon / 30) % 12;
+  var deg  = lon % 30;
+  var pada = Math.floor(deg / (30/9)); // 0-8
+  // Navamsa start sign based on rasi group
+  var starts = [0,9,6,3, 0,9,6,3, 0,9,6,3]; // Mesha group starts
+  var navStart = [0,4,8,1,5,9,2,6,10,3,7,11][rasi];
+  return (navStart + pada) % 12;
+}
+
+function grahaNavamsa(J) {
+  var T=(J-2451545)/36525;
+  var sS=sid(sunL(J),J);
+  var mS=sid(moonL(J),J);
+  function pl(L0,Ld){return sid(((L0+Ld*T)%360+360)%360,J);}
+  var lons=[sS,mS,pl(355.433,19140.2993),pl(252.2509,149472.6674),pl(34.3515,3034.9057),pl(181.9798,58517.8156),pl(50.0774,1222.1138)];
+  var rahu=((125.0445-1934.1363*T)%360+360)%360,rS=sid(rahu,J);
+  lons.push(rS,(rS+180)%360);
+  var names=['சூ','ச','செ','பு','கு','சுக்','சனி','ரா','கே'];
+  return names.map(function(n,i){
+    return {n:n, r:navamsaSign(lons[i]), d:(lons[i]%30).toFixed(0)};
+  });
+}
+
+// South Indian Chart Builder
+// SI chart positions (0-indexed): 
+// Row0: cells 0,1,2,3 = Pisces,Aries,Taurus,Gemini (top row L->R)
+// Actually SI layout:
+// [Pis][Ari][Tau][Gem]
+// [Aqu][   ][   ][Can]
+// [Cap][   ][   ][Leo]
+// [Sag][Sco][Lib][Vir]
+// Rasi index: 0=Mesha...11=Meena
+// Cell positions for each rasi (0-15, row*4+col):
+var RASI_CELL = [1,2,3,7,11,10,9,8,4,0,12,13]; // Mesha=cell1, Rishabha=cell2...
+// Actually standard South Indian:
+// Top row L-R: Meena(11),Mesha(0),Rishabha(1),Mithuna(2)
+// Left col T-B: Kumbha(10),Makara(9)
+// Right col T-B: Kataka(3),Simha(4)  
+// Bottom row L-R: Dhanus(8),Vrischika(7),Tula(6),Kanya(5)
+var CELL_RASI = [11,0,1,2, 10,-1,-1,3, 9,-1,-1,4, 8,7,6,5];
+// So rasi->cell:
+var RASI_TO_CELL = [1,2,3,7,11,15,14,13,12,8,4,0];
+
+function buildSIChart(grahaArr, lagnaRasi, title) {
+  var cells = [];
+  var i;
+  for(i=0;i<16;i++) cells.push([]);
+  
+  // Place grahas
+  grahaArr.forEach(function(g) {
+    var cell = RASI_TO_CELL[g.r];
+    cells[cell].push(g.n + g.d + '°');
+  });
+  
+  var html = '<div class="chart-title">' + title + '</div><div class="si-chart">';
+  
+  for(i=0;i<16;i++) {
+    var rasi = CELL_RASI[i];
+    if(rasi === -1) {
+      // Center cells
+      if(i===5) html += '<td colspan="2"><div class="si-cell center" style="grid-column:span 1;">இராசி</div>';
+      html += '<div class="si-cell center"></div>';
+    } else {
+      var isLagna = (rasi === lagnaRasi);
+      var content = '<div class="si-cell' + (isLagna?' empty':'') + '">';
+      if(isLagna) content += '<div class="lagna-mark">லக்</div>';
+      if(cells[i].length) content += '<div class="graha">' + cells[i].join('<br>') + '</div>';
+      content += '</div>';
+      html += content;
+    }
+  }
+  html += '</div>';
+  return html;
+}
+function dasha(nkI,J){
+  var lord=NK[nkI].l,si=DASHA.findIndex(function(d){return d.n===lord;});
+  var ms=sid(moonL(J),J),sz=360/27,fr=1-(ms%sz)/sz,bal=DASHA[si].y*fr;
+  var by=new Date((J-2440587.5)*86400000).getFullYear(),ty=new Date().getFullYear();
+  var arr=[],cy=by+bal;
+  arr.push({n:DASHA[si].n,y:+bal.toFixed(2),s:by,e:+(by+bal).toFixed(1)});
+  for(var i=1;i<9;i++){var d2=DASHA[(si+i)%9];arr.push({n:d2.n,y:d2.y,s:+cy.toFixed(1),e:+(cy+d2.y).toFixed(1)});cy+=d2.y;}
+  return{arr:arr,cur:arr.find(function(d){return ty>=d.s&&ty<d.e;})||arr[arr.length-1]};
+}
+
+function numBlock(num,method,cls,lp,soul){
+  var M=NM[num],Ml=NM[lp],Ms=NM[soul];
+  return '<div class="mb '+cls+'">'+
+    '<div class="mhd"><span class="mbg">'+method+'</span><span class="mnum">'+num+'</span><span class="mti">'+M.t+'</span></div>'+
+    '<div class="mc2">'+
+      '<div class="mb2"><div class="l">ஆயுள் பாதை</div><div class="n">'+lp+'</div><div class="s">'+Ml.t+'</div></div>'+
+      '<div class="mb2"><div class="l">ஆத்மா எண்</div><div class="n">'+soul+'</div><div class="s">'+Ms.tr.split(',')[0]+'</div></div>'+
+    '</div>'+
+    '<div class="mtr">'+M.tr+'</div>'+
+    '<div class="mg4">'+
+      '<div class="gi"><div class="l">கிரகம்</div><div class="v">'+M.pl+'</div></div>'+
+      '<div class="gi"><div class="l">ராசி</div><div class="v">'+M.ra+'</div></div>'+
+      '<div class="gi"><div class="l">தெய்வம்</div><div class="v">'+M.go+'</div></div>'+
+      '<div class="gi"><div class="l">ரத்தினம்</div><div class="v">'+M.ge+'</div></div>'+
+      '<div class="gi"><div class="l">நிறம்</div><div class="v">'+M.co+'</div></div>'+
+      '<div class="gi"><div class="l">அதிர்ஷ்ட நாட்கள்</div><div class="v">'+M.da.join(', ')+'</div></div>'+
+    '</div></div>';}
+
+function go() {
+  var name = document.getElementById('nm').value.trim();
+  var dob  = document.getElementById('bd').value;
+  var tstr = document.getElementById('bt').value || '06:00';
+  if (!name || !dob) { alert('பெயர் மற்றும் பிறந்த தேதி உள்ளிடவும்!'); return; }
+
+  var loc = getLoc();
+  var parts = dob.split('-'); var y=+parts[0],mo=+parts[1],da=+parts[2];
+  var tp = tstr.split(':'); var hl = +tp[0] + +tp[1]/60;
+  var Jb = bjd(y,mo,da,hl,loc.tz);
+  var Jn = jd(y,mo,da,12-loc.tz);
+
+  var p=cname(name,PYTH), ch=cname(name,CHALD), lp=clp(dob), soul=csoul(name);
+  var sr=sunrise(y,mo,da,loc.lat,loc.lon,loc.tz);
+  var tn=tithi(Jb),yn=yoga(Jb),kn=karan(Jb),vn=vaara(Jb);
+  var nkr=nkpada(Jb); var nk=NK[nkr.i]; var pada=nkr.p;
+  var moonRi=Math.floor(sid(moonL(Jb),Jb)/30)%12;
+  var lagnaI=calcLagna(y,mo,da,hl,loc.lat,loc.lon,loc.tz);
+  var gr=graha(Jb);
+  var ds=dasha(nkr.i,Jb);
+  var pak=tn<=15?'சுக்லபக்ஷம் (வளர்பிறை)':'கிருஷ்ணபக்ஷம் (தேய்பிறை)';
+
+  // Numerology tab
+  document.getElementById('pn').innerHTML =
+    numBlock(p,'PYTHAGOREAN','py',lp,soul) +
+    numBlock(ch,'CHALDEAN','ch',lp,soul);
+
+  // Panchang tab
+  document.getElementById('pp').innerHTML =
+    '<div class="rs c1"><div class="rst">📅 பஞ்சாங்கம்</div>' +
+    ir('இடம்', loc.lat.toFixed(4)+'°N · '+loc.lon.toFixed(4)+'°E', true) +
+    ir('சூரிய உதயம்', '🌅 '+sr.rise, true) +
+    ir('சூரிய அஸ்தமனம்', '🌇 '+sr.set, true) +
+    ir('மத்தியாகனம்', '☀️ '+sr.noon) +
+    ir('வாரம்', VN[vn]+' — '+VL[vn]+' வாரம்') +
+    ir('திதி', TN[tn-1]+' ('+tn+') · '+pak) +
+    ir('யோகம்', YN[yn]) +
+    ir('கரணம்', KN[kn]) + '</div>';
+
+  // Astro tab
+  var gh='<div class="gg">';
+  gr.forEach(function(g){gh+='<div class="gc"><div class="gn">'+g.n+'</div><div class="gr">'+g.r+'</div><div class="gd">'+g.d+'°</div></div>';});
+  gh+='</div>';
+  // Build South Indian charts
+  var grahaShort = gr.map(function(g) {
+    var shorts = {'சூரியன்':'சூ','சந்திரன்':'ச','செவ்வாய்':'செ','புதன்':'பு','குரு':'கு','சுக்கிரன்':'சுக்','சனி':'சனி','ராகு':'ரா','கேது':'கே'};
+    return {n: shorts[g.n]||g.n, r: Math.floor(g.lon/30)%12, d: parseFloat(g.d).toFixed(0)};
+  });
+  // Add lagna to chart
+  var lagnaShort = {n:'லக்', r: lagnaI, d: ''};
+  var rasiGrahas = grahaShort.concat([lagnaShort]);
+  
+  // Navamsa grahas
+  var navGrahas = grahaNavamsa(Jb);
+  var navLagna = {n:'லக்', r: navamsaSign(sid((lagnaI*30+15),Jb)), d:''};
+  var navAll = navGrahas.concat([navLagna]);
+
+  var rasiChart  = buildSIChart(rasiGrahas,  lagnaI,  'இராசி');
+  var navChart   = buildSIChart(navAll, navLagna.r, 'நவாம்சம்');
+
+  document.getElementById('pa').innerHTML =
+    '<div class="charts-wrap">' + rasiChart + navChart + '</div>' +
+    '<div class="rs c2"><div class="rst">🌙 ராசி &amp; லக்னம்</div>' +
+    ir('சந்திர ராசி', RASI[moonRi], true) +
+    ir('லக்னம்', RASI[lagnaI], true) +
+    ir('நட்சத்திரம்', nk.n+' — பாதம் '+pada) +
+    ir('நட்சத்திர அதிபதி', nk.l) +
+    ir('அதிஷ்டான தெய்வம்', nk.d) +
+    ir('பாத தெய்வம்', ['அக்னி','பூமி','வாயு','ஆகாயம்'][pada-1]) +
+    '</div><div class="rs c3"><div class="rst">🪐 நவகிரக நிலை (Tirukanitham)</div>'+gh+'</div>';
+
+  // Dasha tab
+  var tot=120, dh='<div class="rs c4"><div class="rst">⏳ விம்சோத்தரி தசா</div>'+
+    '<div class="dc">🌟 தற்போது: <strong>'+ds.cur.n+' தசா</strong> ('+Math.floor(ds.cur.s)+'–'+Math.floor(ds.cur.e)+')</div>';
+  ds.arr.forEach(function(x){
+    var cur=x.n===ds.cur.n,pct=(x.y/tot*100).toFixed(1);
+    dh+='<div class="dr"><div class="dh"><span class="dp" style="'+(cur?'color:#f0c96e;font-weight:600':'')+'">'+
+      (cur?'▶ ':'')+x.n+' தசா</span><span class="dt">'+Math.floor(x.s)+'–'+Math.floor(x.e)+' ('+x.y+'y)</span></div>'+
+      '<div class="db"><div class="df" style="width:'+pct+'%;'+(cur?'background:linear-gradient(90deg,#ff6b2b,#d4a853)':'')+'"></div></div></div>';
+  });
+  dh+='</div>';
+  document.getElementById('pd').innerHTML=dh;
+
+  // Lucky tab
+  var M2=NM[lp];
+  document.getElementById('pl').innerHTML =
+    '<div class="rs c1"><div class="rst">✨ அதிர்ஷ்ட தகவல்கள்</div>' +
+    ir('அதிர்ஷ்ட எண்கள்','<div class="tr">'+[lp,(lp%9)+1,((lp+2)%9)+1].map(function(n){return'<span class="tg tn">'+n+'</span>';}).join('')+'</div>') +
+    ir('அதிர்ஷ்ட நாட்கள்','<div class="tr">'+M2.da.map(function(d){return'<span class="tg td">'+d+'</span>';}).join('')+'</div>') +
+    ir('நிறங்கள்','<div class="tr">'+M2.co.split('/').map(function(c){return'<span class="tg tc">'+c.trim()+'</span>';}).join('')+'</div>') +
+    ir('ரத்தினம்','<span class="tg te">'+M2.ge+'</span>') +
+    ir('தெய்வம்','<span class="tg tg2">'+M2.go+'</span>') +
+    '</div>';
+
+  // Report tab
+  document.getElementById('pr').innerHTML =
+    '<div class="rb">'+
+    '<strong>🙏 ஜோதிட எண் சாஸ்திர அறிக்கை</strong><br><br>'+
+    '<strong>பெயர்:</strong> '+name+' &nbsp;|&nbsp; <strong>தேதி:</strong> '+dob+' &nbsp;|&nbsp; <strong>நேரம்:</strong> '+tstr+'<br>'+
+    '<strong>இடம்:</strong> '+loc.name+'<br><br>'+
+    '<strong>✦ பஞ்சாங்கம்:</strong> சூரிய உதயம் <strong>'+sr.rise+'</strong>, அஸ்தமனம் <strong>'+sr.set+'</strong>. வாரம்: <strong>'+VN[vn]+'</strong>. திதி: <strong>'+TN[tn-1]+'</strong>.<br><br>'+
+    '<strong>✦ எண்கணிதம்:</strong> Pythagorean <strong>'+p+'</strong> · Chaldean <strong>'+ch+'</strong>. ஆயுள் பாதை <strong>'+lp+'</strong> ('+NM[lp].pl+' ஆதிக்கம்).<br><br>'+
+    '<strong>✦ ஜோதிடம்:</strong> ராசி: <strong>'+RASI[moonRi]+'</strong> · லக்னம்: <strong>'+RASI[lagnaI]+'</strong><br>'+
+    'நட்சத்திரம்: <strong>'+nk.n+'</strong>, பாதம் '+pada+', அதிபதி: <strong>'+nk.l+'</strong><br><br>'+
+    '<strong>✦ தசா:</strong> தற்போது <strong>'+ds.cur.n+' தசா</strong> ('+Math.floor(ds.cur.s)+'–'+Math.floor(ds.cur.e)+').<br><br>'+
+    '<em style="color:#8a7a9a;font-size:0.75rem;">Tirukanitham ayanamsha · Jean Meeus · ஆன்மீக வழிகாட்டலுக்கானது மட்டுமே.</em>'+
+    '</div>';
+
+  document.getElementById('results').style.display='block';
+  document.getElementById('results').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
